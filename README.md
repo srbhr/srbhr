@@ -1,8 +1,8 @@
 <a href="https://srbhr.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.webp">
-    <img alt="Saurabh Rai (@srbhr). Building Resume Matcher, your full AI toolkit to build resumes, apply for jobs and fine-tune them. Beat the ATS for $0, not $200 a year. Solutions engineer and DevRel at Apideck. Prev. SWIRL AI Search and TCS. Banner: a painted courtyard with a pink wall, bougainvillea, cypress trees and a pool, beside a house drawn in typed letters." src="assets/header-dark.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-ff56d96c.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light-18c81fce.webp">
+    <img alt="Saurabh Rai (@srbhr). Building Resume Matcher, your full AI toolkit to build resumes, apply for jobs and fine-tune them. Beat the ATS for $0, not $200 a year. Solutions engineer and DevRel at Apideck. Prev. SWIRL AI Search and TCS. Banner: a painted courtyard with a pink wall, bougainvillea, cypress trees and a pool, beside a house drawn in typed letters." src="assets/header-dark-ff56d96c.webp">
   </picture>
 </a>
 
