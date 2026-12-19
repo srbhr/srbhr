@@ -1,12 +1,12 @@
 <a href="https://srbhr.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srbhr/srbhr/main/assets/header-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/srbhr/srbhr/main/assets/header-light.webp">
-    <img alt="Saurabh Rai (@srbhr). Full Stack, DevRel and Solutions Engineer. Creator of Resume Matcher. Banner: a watercolour of Jaipur, the Pink City, printed over a newspaper page." src="https://raw.githubusercontent.com/srbhr/srbhr/main/assets/header-dark.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.webp">
+    <img alt="Saurabh Rai (@srbhr). Made Resume Matcher so beating the ATS wouldn’t cost $200 a year. 29.6K stars, #2 on GitHub Trending. Day job: DevRel at Apideck. Banner: a watercolour of Jaipur, the Pink City, printed over a newspaper page." src="assets/header-dark.webp">
   </picture>
 </a>
 
-Hi! 👋 I build developer tools people actually use, and write about AI, APIs and dev tools on [my blog](https://srbhr.com/blog).
+I build developer tools people actually use, and write about AI, APIs and dev tools on [my blog](https://srbhr.com/blog).
 
 ## ✨ Checkout [Resume Matcher](https://github.com/srbhr/Resume-Matcher) to get hired faster
 
