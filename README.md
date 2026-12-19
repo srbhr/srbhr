@@ -2,13 +2,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.webp">
-    <img alt="Saurabh Rai (@srbhr). Building Resume Matcher, your full AI toolkit to build resumes, apply for jobs and fine-tune them. Beat the ATS for $0, not $200 a year. Solutions engineer and DevRel at Apideck, working on product. Previously at SWIRL and TCS. Banner: a painted courtyard with a pink wall, bougainvillea, cypress trees and a pool, beside a house drawn in typed letters." src="assets/header-dark.webp">
+    <img alt="Saurabh Rai (@srbhr). Building Resume Matcher, your full AI toolkit to build resumes, apply for jobs and fine-tune them. Beat the ATS for $0, not $200 a year. Solutions engineer and DevRel at Apideck. Prev. SWIRL AI Search and TCS. Banner: a painted courtyard with a pink wall, bougainvillea, cypress trees and a pool, beside a house drawn in typed letters." src="assets/header-dark.webp">
   </picture>
 </a>
 
 ## Work
 
-I'm a solutions engineer and DevRel at [Apideck](https://www.apideck.com), where I help developers build on its unified APIs and work on the product. Before that I did developer relations and growth at [SWIRL](https://swirlaiconnect.com), and built insurance apps as a systems engineer at [TCS](https://www.tcs.com). On the side, I designed and built the site for [Vector Podcast](https://vectorpodcast.com), mentored at Weaviate through [Google Summer of Code](https://summerofcode.withgoogle.com), and grew a developer community at [Invide Labs](https://invidelabs.com).
+I'm a solutions engineer and DevRel at [Apideck](https://www.apideck.com), where I help developers build on its unified APIs. Before that I did developer relations and growth at [SWIRL](https://swirlaiconnect.com), and built insurance apps as a systems engineer at [TCS](https://www.tcs.com). On the side, I designed and built the site for [Vector Podcast](https://vectorpodcast.com), mentored at Weaviate through [Google Summer of Code](https://summerofcode.withgoogle.com), and grew a developer community at [Invide Labs](https://invidelabs.com).
 
 ## Writing
 
