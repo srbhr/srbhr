@@ -30,6 +30,7 @@ Tailors your resume to a job description and exports an ATS-friendly PDF. It run
 <a href="https://x.com/ssrbhr"><img src="assets/buttons/x.png" alt="X / Twitter" height="32"></a>
 <a href="https://medium.com/@srbhr"><img src="assets/buttons/medium.png" alt="Medium" height="32"></a>
 <a href="https://bsky.app/profile/srbhr.bsky.social"><img src="assets/buttons/bluesky.png" alt="Bluesky" height="32"></a>
+<a href="https://substack.com/@srbhr"><img src="assets/buttons/substack.png" alt="Substack" height="32"></a>
 
 ## And if you ... like to talk for hours
 
