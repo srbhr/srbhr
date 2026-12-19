@@ -25,19 +25,17 @@ Tailors your resume to a job description and exports an ATS-friendly PDF. It run
 
 ## Connect with me
 
+<a href="https://srbhr.com"><img src="assets/buttons/site.webp" alt="srbhr.com" height="32"></a>
 <a href="https://dev.to/srbhr"><img src="assets/buttons/dev.webp" alt="DEV" height="32"></a>
 <a href="https://linkedin.com/in/srbhr"><img src="assets/buttons/linkedin.webp" alt="LinkedIn" height="32"></a>
 <a href="https://x.com/ssrbhr"><img src="assets/buttons/x.webp" alt="X / Twitter" height="32"></a>
 <a href="https://medium.com/@srbhr"><img src="assets/buttons/medium.webp" alt="Medium" height="32"></a>
 <a href="https://bsky.app/profile/srbhr.bsky.social"><img src="assets/buttons/bluesky.webp" alt="Bluesky" height="32"></a>
 <a href="https://substack.com/@srbhr"><img src="assets/buttons/substack.webp" alt="Substack" height="32"></a>
+<a href="mailto:srbh077@gmail.com"><img src="assets/buttons/email.webp" alt="Email srbh077@gmail.com" height="32"></a>
 
-## And if you ... like to talk for hours
+## Let's talk
 
-Go Ahead Now! → [Call me ... _maybe_](https://cal.com/srbhrai)
-
-We can discuss anything from AI, LLMs, and growth engineering to developer relations and product development. I'm always open to new ideas and collaborations. 😄
+Book a call to talk with me and get guidance on open source, AI and LLMs, developer relations or growth engineering.
 
 <a href="https://cal.com/srbhrai"><img src="assets/buttons/call.webp" alt="Book a call on cal.com/srbhrai" height="32"></a>
-<a href="https://srbhr.com"><img src="assets/buttons/site.webp" alt="srbhr.com" height="32"></a>
-<a href="mailto:srbh077@gmail.com"><img src="assets/buttons/email.webp" alt="Email srbh077@gmail.com" height="32"></a>
