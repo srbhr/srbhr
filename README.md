@@ -18,19 +18,19 @@ I write about AI, search and developer tools on [DEV](https://dev.to/srbhr) and 
 
 Tailors your resume to a job description and exports an ATS-friendly PDF. It runs locally with Ollama, so your resume never has to leave your machine, or with 100+ hosted models. People in the US, China and India have written in after landing interviews with it. Part of the Vercel OSS Summer 2025 program, with 2,400 people on Discord.
 
-<a href="https://github.com/srbhr/Resume-Matcher"><img src="assets/buttons/rm-repo.png" alt="Resume Matcher on GitHub" height="32"></a>
-<a href="https://github.com/srbhr/Resume-Matcher/stargazers"><img src="assets/buttons/rm-stars.png" alt="29.6K stars" height="32"></a>
-<a href="https://github.com/srbhr/Resume-Matcher/forks"><img src="assets/buttons/rm-forks.png" alt="5.1K forks" height="32"></a>
-<a href="https://resumematcher.fyi"><img src="assets/buttons/rm-site.png" alt="resumematcher.fyi" height="32"></a>
+<a href="https://github.com/srbhr/Resume-Matcher"><img src="assets/buttons/rm-repo.webp" alt="Resume Matcher on GitHub" height="32"></a>
+<a href="https://github.com/srbhr/Resume-Matcher/stargazers"><img src="assets/buttons/rm-stars.webp" alt="29.6K stars" height="32"></a>
+<a href="https://github.com/srbhr/Resume-Matcher/forks"><img src="assets/buttons/rm-forks.webp" alt="5.1K forks" height="32"></a>
+<a href="https://resumematcher.fyi"><img src="assets/buttons/rm-site.webp" alt="resumematcher.fyi" height="32"></a>
 
 ## Connect with me
 
-<a href="https://dev.to/srbhr"><img src="assets/buttons/dev.png" alt="DEV" height="32"></a>
-<a href="https://linkedin.com/in/srbhr"><img src="assets/buttons/linkedin.png" alt="LinkedIn" height="32"></a>
-<a href="https://x.com/ssrbhr"><img src="assets/buttons/x.png" alt="X / Twitter" height="32"></a>
-<a href="https://medium.com/@srbhr"><img src="assets/buttons/medium.png" alt="Medium" height="32"></a>
-<a href="https://bsky.app/profile/srbhr.bsky.social"><img src="assets/buttons/bluesky.png" alt="Bluesky" height="32"></a>
-<a href="https://substack.com/@srbhr"><img src="assets/buttons/substack.png" alt="Substack" height="32"></a>
+<a href="https://dev.to/srbhr"><img src="assets/buttons/dev.webp" alt="DEV" height="32"></a>
+<a href="https://linkedin.com/in/srbhr"><img src="assets/buttons/linkedin.webp" alt="LinkedIn" height="32"></a>
+<a href="https://x.com/ssrbhr"><img src="assets/buttons/x.webp" alt="X / Twitter" height="32"></a>
+<a href="https://medium.com/@srbhr"><img src="assets/buttons/medium.webp" alt="Medium" height="32"></a>
+<a href="https://bsky.app/profile/srbhr.bsky.social"><img src="assets/buttons/bluesky.webp" alt="Bluesky" height="32"></a>
+<a href="https://substack.com/@srbhr"><img src="assets/buttons/substack.webp" alt="Substack" height="32"></a>
 
 ## And if you ... like to talk for hours
 
@@ -38,6 +38,6 @@ Go Ahead Now! → [Call me ... _maybe_](https://cal.com/srbhrai)
 
 We can discuss anything from AI, LLMs, and growth engineering to developer relations and product development. I'm always open to new ideas and collaborations. 😄
 
-<a href="https://cal.com/srbhrai"><img src="assets/buttons/call.png" alt="Book a call on cal.com/srbhrai" height="32"></a>
-<a href="https://srbhr.com"><img src="assets/buttons/site.png" alt="srbhr.com" height="32"></a>
-<a href="mailto:srbh077@gmail.com"><img src="assets/buttons/email.png" alt="Email srbh077@gmail.com" height="32"></a>
+<a href="https://cal.com/srbhrai"><img src="assets/buttons/call.webp" alt="Book a call on cal.com/srbhrai" height="32"></a>
+<a href="https://srbhr.com"><img src="assets/buttons/site.webp" alt="srbhr.com" height="32"></a>
+<a href="mailto:srbh077@gmail.com"><img src="assets/buttons/email.webp" alt="Email srbh077@gmail.com" height="32"></a>
