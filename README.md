@@ -10,15 +10,15 @@ I build developer tools and write about AI, search and APIs. Essays on everythin
 
 ## Work
 
-<a href="https://www.apideck.com"><img src="assets/badges/apideck.png" alt="Apideck" height="28" align="absmiddle"></a>&nbsp; DevRel and solutions engineering; launched the MCP Server, #7 Product of the Day &middot; 2025 – now
+<a href="https://www.apideck.com"><img src="assets/badges/apideck.png" alt="Apideck" height="28" align="absmiddle"></a>&nbsp; DevRel; led the MCP Server launch to #7 Product of the Day &middot; 2025 – now
 
-<a href="https://swirlaiconnect.com"><img src="assets/badges/swirl.png" alt="SWIRL" height="28" align="absmiddle"></a>&nbsp; First DevRel hire; site traffic from ~300 visits a month to 500K+ a year &middot; 2023 – 2025
+<a href="https://swirlaiconnect.com"><img src="assets/badges/swirl.png" alt="SWIRL" height="28" align="absmiddle"></a>&nbsp; First DevRel hire; grew site traffic to 500K+ visits a year &middot; 2023 – 2025
 
-<a href="https://www.tcs.com"><img src="assets/badges/tcs.png" alt="TCS" height="28" align="absmiddle"></a>&nbsp; Systems Engineer; delivered 6 insurance apps to ~500 users across APAC &middot; 2021 – 2024
+<a href="https://www.tcs.com"><img src="assets/badges/tcs.png" alt="TCS" height="28" align="absmiddle"></a>&nbsp; Systems Engineer; shipped 6 insurance apps for ~500 users in APAC &middot; 2021 – 2024
 
-<a href="https://invidelabs.com"><img src="assets/badges/invide-labs.png" alt="Invide Labs" height="28" align="absmiddle"></a>&nbsp; Developer relations; grew a developer community from zero to 5,000+ &middot; 2021 – 2023
+<a href="https://invidelabs.com"><img src="assets/badges/invide-labs.png" alt="Invide Labs" height="28" align="absmiddle"></a>&nbsp; Grew a developer community from zero to 5,000+ members &middot; 2021 – 2023
 
-<a href="https://summerofcode.withgoogle.com"><img src="assets/badges/gsoc.png" alt="Google Summer of Code" height="28" align="absmiddle"></a>&nbsp; Mentored three students and a technical writer at Weaviate &middot; 2022
+<a href="https://summerofcode.withgoogle.com"><img src="assets/badges/gsoc.png" alt="Google Summer of Code (GSoC)" height="28" align="absmiddle"></a>&nbsp; Mentored three students and a technical writer at Weaviate &middot; 2022
 
 ## Resume Matcher
 
@@ -41,9 +41,9 @@ My technical posts on [DEV](https://dev.to/srbhr) and [Medium](https://medium.co
 
 ## On the side
 
-<a href="https://aipro.fyi"><img src="assets/badges/aipro.png" alt="aipro.fyi" height="28" align="absmiddle"></a>&nbsp; A journal on getting good at things with AI, now writing vector databases from first principles &middot; part 1 of 6 out
+<a href="https://aipro.fyi"><img src="assets/badges/aipro.png" alt="aipro.fyi" height="28" align="absmiddle"></a>&nbsp; A journal on getting good with AI; vector databases series, part 1 of 6 out
 
-<a href="https://vectorpodcast.com"><img src="assets/badges/vector-podcast.png" alt="Vector Podcast" height="28" align="absmiddle"></a>&nbsp; Designed and built the site for a podcast on search and AI research; I write for it and run its SEO &middot; 2021 – now
+<a href="https://vectorpodcast.com"><img src="assets/badges/vector-podcast.png" alt="Vector Podcast" height="28" align="absmiddle"></a>&nbsp; Designed and built the site; I write for it and run its SEO &middot; 2021 – now
 
 ## Connect with me
 
